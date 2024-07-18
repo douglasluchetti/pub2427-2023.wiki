@@ -21,6 +21,10 @@ Este projeto é uma aplicação web destinada a apoiar o processo de avaliação
   - `redireciona_questionario.php`: Controlador para redirecionar questionários.
   - `salvar_plano.php`: Controlador para salvar planos.
 
+
+- `views/`: Pasta contendo as visões da aplicação, responsáveis pela apresentação da interface ao usuário.
+  - `nova_senha.php`: Visão para criação de nova senha.
+
 - `css/`: Pasta contendo os arquivos de estilo da aplicação.
   - `styles.css`: Arquivo de estilo principal.
 
@@ -32,18 +36,14 @@ Este projeto é uma aplicação web destinada a apoiar o processo de avaliação
 - `index.php`: Página inicial da aplicação.
 
 - `phpmailer/`: Pasta contendo a biblioteca PHPMailer, utilizada para o envio de e-mails.
-  - `.editorconfig`, `COMMITMENT`, `composer.json`, ...: Arquivos de configuração e documentação da biblioteca.
+
+- `tinymce/`: Pasta contendo a biblioteca TinyMCE, utilizada para edição de texto.
 
 - `pub2427.sql`: Arquivo contendo o dump do banco de dados utilizado pela aplicação.
 
 - `README.md`: Arquivo de documentação do projeto, contendo informações gerais sobre a aplicação.
 
-- `tinymce/`: Pasta contendo a biblioteca TinyMCE, utilizada para edição de texto rico.
-  - `langs/README.md`: Documentação específica para traduções.
-  - `plugins/help/js/i18n/keynav/pt_BR.js`: Arquivo de internacionalização para navegação por teclado em português do Brasil.
-  - `plugins/help/js/i18n/keynav/pt_PT.js`: Arquivo de internacionalização para navegação por teclado em português de Portugal.
 
-- `views/`: Pasta contendo as visões da aplicação, responsáveis pela apresentação da interface ao usuário.
-  - `nova_senha.php`: Visão para criação de nova senha.
+
 
 Este projeto é totalmente open source e está disponível no GitHub para acesso ao código-fonte, relatar problemas ou contribuir com melhorias.
