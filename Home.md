@@ -62,4 +62,3 @@ A estrutura de pastas e arquivos do projeto:
 - `pub2427.sql`: Arquivo contendo o dump do banco de dados utilizado pela aplicação.
 
 - `README.md`: Arquivo de documentação do projeto, contendo informações gerais sobre a aplicação.
-
