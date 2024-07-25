@@ -30,10 +30,15 @@ A importação de questionários é o processo de carregar arquivos de question�
 
 #### Como fazer?
 
+
+Utilizando o template abaixo:
+[Questionário.csv](https://github.com/user-attachments/files/16380212/Questionario.csv)
+
 1. Navegue até a página de criação de instância.
 2. Clique no botão "UPLOAD" ao lado de "Questionários".
 3. Selecione os arquivos de questionário no formato `.csv` e clique em "Abrir".
 4. O sistema fará o upload e processará os arquivos automaticamente.
+
 5. Certifique-se de que os arquivos seguem a formatação adequada. [Link para o template de questionário]
 
 ### Importar Lista de Alunos
@@ -44,11 +49,15 @@ A importação de listas de alunos é o processo de carregar arquivos contendo i
 
 #### Como fazer?
 
+Utilizando o template abaixo:
+[ListadePresença-ABC1111.csv](https://github.com/user-attachments/files/16380190/ListadePresenca-ABC1111.csv)
+
 1. Navegue até a página de criação de instância.
 2. Clique no botão "UPLOAD" ao lado de "Turmas de alunos".
 3. Selecione os arquivos de lista de alunos no formato `.csv` e clique em "Abrir".
 4. O sistema fará o upload e processará os arquivos automaticamente.
-5. Certifique-se de que os arquivos seguem a formatação adequada. [Link para o template de lista de alunos]
+5. Certifique-se de que os arquivos seguem a formatação adequada. 
+
 
 ## Acompanhamento das Instâncias
 
