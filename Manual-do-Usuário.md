@@ -1,4 +1,4 @@
-# Manual de Uso - Administrador do Sistema
+# Manual do Usuário
 
 ## Introdução
 
