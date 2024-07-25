@@ -31,7 +31,7 @@ A importação de questionários é o processo de carregar arquivos de question�
 #### Como fazer?
 
 
-Utilizando o template abaixo:
+Utilizando o template:
 [Questionário.csv](https://github.com/user-attachments/files/16380212/Questionario.csv)
 
 1. Navegue até a página de criação de instância.
@@ -49,7 +49,7 @@ A importação de listas de alunos é o processo de carregar arquivos contendo i
 
 #### Como fazer?
 
-Utilizando o template abaixo:
+Utilizando o template:
 [ListadePresença-ABC1111.csv](https://github.com/user-attachments/files/16380190/ListadePresenca-ABC1111.csv)
 
 1. Navegue até a página de criação de instância.
